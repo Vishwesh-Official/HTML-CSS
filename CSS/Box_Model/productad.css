@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+div {
+    width: 100%;
+    background-image: linear-gradient(to right, #ff6b6b, #ee5aaa);
+}
+
+h1 {
+    font-family: 'Roboto';
+    color: white;
+    text-align: center;
+}
+
+.p1 {
+    font-family: open Sans;
+    caption-side: #ffffff;
+    text-align: center;
+}
+
+.div2 {
+    margin-left: auto;
+    margin-right: auto;
+    margin: 100px;
+    margin-top: 10px;
+    background-color: white;
+}
+
+.off {
+    border: 0px solid #ff5722;
+    background-color: #ff5722;
+    border-radius: 25px;
+    padding: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: #ffffff;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+img {
+    margin: 25%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+h3 {
+    font-family: "Roboto";
+    color: #333333;
+    text-align: center;
+}
+
+p {
+    font-family: "Roboto";
+    color: #666666;
+    text-align: center;
+}
+
+h2 {
+    font-family: "Roboto";
+    color: #333333;
+    text-align: center;
+}
+
+button {
+    border: 1px solid black;
+    background-color: #ff5722;
+    border-radius: 25px;
+    padding: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: #ffffff;
+    margin-left: auto;
+    margin-right: auto;
+}
